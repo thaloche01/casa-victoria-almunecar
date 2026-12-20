@@ -278,7 +278,7 @@
         <details class="faq-item"${idx === 0 ? " open" : ""}>
           <summary>
             <span>${escapeHtml(item.q)}</span>
-            <span class="faq-icon" aria-hidden="true">+</span>
+            <span class="faq-icon" aria-hidden="true"></span>
           </summary>
           <p class="faq-answer">${escapeHtml(item.a)}</p>
         </details>
