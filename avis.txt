@@ -1,0 +1,96 @@
+# ==============================================================================
+#  AVIS DES VOYAGEURS — CASA VICTORIA (ALMUÑÉCAR)
+# ==============================================================================
+#
+#  BONJOUR NATHALIE !
+#  Pour ajouter un nouvel avis sur votre site, c'est très simple :
+#
+#  1. Cliquez sur le petit crayon en haut à droite sur GitHub (« Edit this file »)
+#  2. Copiez le modèle ci-dessous et collez-le TOUT EN HAUT de la liste (juste
+#     en dessous de la ligne "=== LISTE DES AVIS ===") pour qu'il apparaisse en premier :
+#
+#     Nom: Prénom du voyageur
+#     Date: Mois Année (ex: Novembre 2026)
+#     Note: 5
+#     Source: Airbnb
+#     Texte: Collez ici le commentaire du voyageur.
+#     ---
+#
+#  3. Cliquez sur le bouton vert « Commit changes... » deux fois.
+#  4. C'est tout ! Votre site se mettra à jour tout seul en 1 à 2 minutes.
+#
+#  ASTUCE : Si le commentaire est en anglais ou espagnol, vous pouvez simplement
+#  le coller tel quel après "Texte:", ça marche très bien !
+# ==============================================================================
+
+# === LISTE DES AVIS ===
+
+Nom: Pedro
+Date: Octobre 2026
+Note: 5
+Source: Airbnb
+Texte: La maison est confortable, chaleureuse grâce à sa construction en bois, avec la climatisation dans les chambres. Les lits sont très confortables. La maison annexe est idéale pour vivre à l'extérieur, avec des vues exceptionnelles et un jacuzzi majestueux. Nathalie et Fran ont été très attentifs et flexibles sur les horaires. Il faut monter un peu pour avoir ces vues, mais ça en vaut vraiment la peine. Nous reviendrons à coup sûr !
+---
+
+Nom: Aymen
+Date: Juillet 2026
+Note: 5
+Source: Airbnb
+Texte: Étant les premiers avec mon groupe d'amis à séjourner après les travaux, nous avons été agréablement surpris de découvrir la superbe véranda et cuisine extérieure. La Casa Victoria est une douceur à vivre, avec sa vue imprenable et ses commodités où tout est fait pour vous faire sentir chez vous. C'est probablement l'un des meilleurs endroits où j'ai passé des vacances.
+---
+
+Nom: Thomas
+Date: Janvier 2026
+Note: 5
+Source: Airbnb
+Texte: Chalet sur la montagne avec une vue fantastique et un grand spa de nage. Nouveaux lits avec de très bons matelas, salle de bains rénovée. La propriété est entièrement clôturée et était parfaite pour nos chiens. Nathalie investit beaucoup dans la maison et l'équipement. Nous avions tout ce dont nous avions besoin, nous avons passé un excellent séjour.
+---
+
+Nom: Ludwyn
+Date: Octobre 2025
+Note: 5
+Source: Airbnb
+Texte: L'emplacement est tout simplement magnifique ! La maison est spacieuse avec 3 chambres et pleine de charme. À l'extérieur, une belle grande terrasse avec de beaux espaces ombragés pour le petit déjeuner et le dîner. Le spa de nage / jacuzzi est TOP ! Et la vue... waouh, waouh, waouh ! Je recommande !
+---
+
+Nom: Miriam
+Date: Août 2025
+Note: 5
+Source: Airbnb
+Texte: Nous avons passé 10 jours dans la maison, elle a tout ce dont vous pourriez avoir besoin. L'accès monte un peu mais cela vaut largement la peine pour les vues qui sont magnifiques ! Le jacuzzi est un vrai plus, et la terrasse dispose de plusieurs zones ombragées pour manger et se détendre. Cela vaut vraiment le détour !
+---
+
+Nom: Ghalib
+Date: Août 2025
+Note: 5
+Source: Airbnb
+Texte: Maison avec une très belle vue sur la mer qui domine toute la côte, tranquillité absolue, spa jacuzzi assez grand avec éclairage nocturne et tout l'équipement nécessaire pour passer de super vacances.
+---
+
+Nom: María Gema
+Date: Août 2024
+Note: 5
+Source: Airbnb
+Texte: Nathalie est charmante et la maison est magnifique. Plusieurs plages à l'eau transparente se trouvent à proximité pour le snorkeling. Le matin on voit le lever du soleil sur la mer au chant des oiseaux, le soir le coucher du soleil sur la montagne, et la nuit sans pollution lumineuse on admire un ciel rempli d'étoiles ! Une semaine merveilleuse, nous reviendrons c'est sûr.
+---
+
+Nom: Angel Luis
+Date: Août 2024
+Note: 5
+Source: Airbnb
+Texte: Chalet en bois et endroit spectaculaire pour se déconnecter et se détendre. Belle vue sur la mer et la montagne et tranquillité assurée. Maison confortable avec tout ce qu'une famille peut souhaiter en vacances. La communication avec Nathalie est excellente, toujours à l'écoute. Nous reviendrons sans hésiter.
+---
+
+Nom: Daniela
+Date: Septembre 2025
+Note: 5
+Source: Airbnb
+Texte: Séjour fantastique et hôtesse très attentionnée. Un vrai petit coin de paradis au calme au-dessus d'Almuñécar.
+---
+
+Nom: Ana
+Date: Août 2025
+Note: 5
+Source: Airbnb
+Texte: Quelques jours de vacances parfaits dans un cadre très calme et reposant. L'hôtesse est très attentive à tout moment, je recommande chaleureusement !
+---

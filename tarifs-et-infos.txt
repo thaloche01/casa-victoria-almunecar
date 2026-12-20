@@ -1,0 +1,56 @@
+# ==============================================================================
+#  TARIFS, DISPONIBILITÉS & CONTACTS — CASA VICTORIA
+# ==============================================================================
+#
+#  Modifiez simplement le texte après les deux-points (:) puis enregistrez
+#  ("Commit changes" sur GitHub). Ne supprimez pas les noms avant le ":".
+#
+#  Laissez vide après le ":" si vous ne souhaitez pas afficher une info.
+# ==============================================================================
+
+# --- BANDEAU DE DISPONIBILITÉ (affiché en haut du site & section tarifs) ---
+Disponibilite_FR: Disponible à partir du 3 octobre 2026 · Location semaine, quinzaine ou au mois hors saison
+Disponibilite_EN: Available from October 3, 2026 · Weekly, fortnightly, or monthly off-season stays
+Disponibilite_ES: Disponible a partir del 3 de octubre de 2026 · Estancias por semana, quincena o mes fuera de temporada
+
+# --- TARIFS INDICATIFS (EN DIRECT) ---
+# Remplacez par vos vrais tarifs par saison !
+Tarif_BasseSaison: 950 € / semaine
+Tarif_MoyenneSaison: 1 350 € / semaine
+Tarif_HauteSaison: 1 800 € / semaine
+Tarif_HorsSaisonMois: Sur demande (tarif doux)
+Tarif_SpaChauffeHiver: 10 € / jour (option hiver)
+Tarif_Note_FR: Ces tarifs sont indicatifs. Contactez Nathalie pour connaître le prix de votre séjour en direct.
+Tarif_Note_EN: These rates are a guide. Contact Nathalie for a direct booking quote for your dates.
+Tarif_Note_ES: Estas tarifas son orientativas. Consulta con Nathalie el precio de la reserva directa para tus fechas.
+
+# --- STATISTIQUES AIRBNB (gage de confiance affiché sur le site) ---
+Note_Airbnb: 4,64
+Nombre_Avis_Logement: 11
+Nombre_Avis_Hote_Total: 61
+Annees_Hote: 10
+Taux_Reponse: 100 %
+Licence_Touristique: VUT/GR/10835
+
+# --- COORDONNÉES DE CONTACT DIRECT (À PERSONNALISER PAR LE NEVEU / NATHALIE) ---
+# Optionnel : laissez vide tant que Formspree est configuré (évite d'exposer l'adresse en clair)
+Email_Contact:
+# Format WhatsApp international sans le "+" ni espaces (ex: 33612345678 ou 34612345678)
+WhatsApp_Numero:
+
+# --- LIENS OFFICIELS ---
+Lien_Airbnb: https://www.airbnb.fr/rooms/1208091919892759398
+Lien_Facebook: https://www.facebook.com/marketplace/item/1833151204762737/
+Video_YouTube_ID: WfSE2UolMQs
+
+# --- OPTIONS AVANCÉES (POUR LE NEVEU — FACULTATIF) ---
+# 1) Si Nathalie préfère ajouter ses avis dans Google Sheets plutôt que avis.txt :
+#    Dans Google Sheets : Fichier > Partager > Publier sur le Web > format CSV
+#    Colonnes attendues : Nom, Date, Note, Source, Texte
+#    Collez le lien CSV ci-dessous (laissez vide pour utiliser avis.txt) :
+GoogleSheet_Avis_CSV:
+
+# 2) Si vous voulez que le formulaire envoie directement un email sans ouvrir
+#    l'application Mail du visiteur (service gratuit Formspree.io ou Web3Forms) :
+#    Collez l'URL Formspree (ex: https://formspree.io/f/xxxxxxxx) ci-dessous :
+Formspree_URL: https://formspree.io/f/xjyragzd
